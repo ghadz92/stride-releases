@@ -1,4 +1,6 @@
-# Stride
+<p align="center"><img src="logo.png" alt="Stride logo" width="128"></p>
+
+<h1 align="center">Stride</h1>
 
 A local-first task and thinking app for Windows and Android. Tasks, a calendar, an Eisenhower matrix, and a block editor for notes and brain dumps, in one quiet black-and-white workspace.
 
